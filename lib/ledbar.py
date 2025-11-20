@@ -17,6 +17,10 @@ class LedBar:
         self.length = length
         self.offset = offset
 
+    @property
+    def empty(self):
+        return jnp.zeros((3, self.length))
+
     def send(self, data):
         if data.shape[0] != self.length:
             # Interpolate data to self.length

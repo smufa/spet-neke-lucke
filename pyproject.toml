@@ -8,6 +8,7 @@ dependencies = [
     "cytoolz>=1.0.1",
     "jax>=0.6.2",
     "matplotlib>=3.10.3",
+    "pygobject>=3.54.5",
     "sacn>=1.11.0",
     "sympy>=1.14.0",
     "watchdog>=6.0.0",

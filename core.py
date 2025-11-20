@@ -7,6 +7,7 @@ from watchdog.events import FileSystemEventHandler
 import manager
 
 import threading
+from lib.media import MediaLoop
 
 class ModuleChangeHandler(FileSystemEventHandler):
     def __init__(self, modules):
@@ -84,6 +85,13 @@ observer.schedule(event_handler, path=".", recursive=True)
 observer.start()
 
 print("File watcher started. Watching for changes in effects and lib directories.")
+
+# Start MediaLoop in a separate thread
+media_loop = MediaLoop()
+media_thread = threading.Thread(target=media_loop)
+media_thread.daemon = True
+media_thread.start()
+
 try:
     while True:
         time.sleep(1)
