@@ -1,0 +1,14 @@
+[project]
+name = "jebes-ui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "cytoolz>=1.0.1",
+    "jax>=0.6.2",
+    "matplotlib>=3.10.3",
+    "sacn>=1.11.0",
+    "sympy>=1.14.0",
+    "watchdog>=6.0.0",
+]
